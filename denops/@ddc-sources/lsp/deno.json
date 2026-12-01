@@ -17,6 +17,6 @@
     "@std/assert": "jsr:@std/assert@~1.0.19",
     "@std/async": "jsr:@std/async@~1.5.1",
     "@uga-rosa/denops-lsputil": "jsr:@uga-rosa/denops-lsputil@~0.10.1",
-    "@vscode-languageserver-protocol": "npm:vscode-languageserver-protocol@~3.18.5"
+    "@vscode-languageserver-protocol": "npm:vscode-languageserver-protocol@~3.18.6"
   }
 }
